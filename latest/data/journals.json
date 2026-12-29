@@ -7,13 +7,6 @@
     "h_index": 357
   },
   {
-    "name": "RadioGraphics",
-    "abbr": "RADIOGRAPHICS",
-    "category": "imaging",
-    "impact_factor": 6.2,
-    "h_index": 222
-  },
-  {
     "name": "IEEE Transactions on Medical Imaging",
     "abbr": "IEEE Trans Med Imaging",
     "category": "imaging",
@@ -35,25 +28,11 @@
     "h_index": 136
   },
   {
-    "name": "European Journal of Nuclear Medicine and Molecular Imaging",
-    "abbr": "Eur J Nucl Med Mol Imaging",
-    "category": "imaging",
-    "impact_factor": 7.6,
-    "h_index": 200
-  },
-  {
-    "name": "European Radiology",
-    "abbr": "Eur Radiol",
-    "category": "imaging",
-    "impact_factor": 6.0,
-    "h_index": 191
-  },
-  {
     "name": "Circulation: Cardiovascular Imaging",
     "abbr": "Circ Cardiovasc Imaging",
     "category": "imaging",
     "impact_factor": 9.1,
-    "h_index": 138
+    "h_index": 146
   },
   {
     "name": "Medical Image Analysis",
@@ -91,17 +70,66 @@
     "h_index": 180
   },
   {
-    "name": "European Heart Journal – Cardiovascular Imaging",
-    "abbr": "Eur Heart J Cardiovasc Imaging",
-    "category": "imaging",
-    "impact_factor": 6.1,
-    "h_index": 133
-  },
-  {
     "name": "Journal of Nuclear Medicine",
     "abbr": "J Nucl Med",
     "category": "imaging",
     "impact_factor": 9.6,
     "h_index": 255
+  },
+  {
+    "name": "Radiology: Artificial Intelligence",
+    "abbr": "Radiol Artif Intell",
+    "category": "imaging",
+    "impact_factor": 20.1,
+    "h_index": 56
+  },
+  {
+    "name": "Seminars in Nuclear Medicine",
+    "abbr": "Semin Nucl Med",
+    "category": "imaging",
+    "impact_factor": 6.6,
+    "h_index": 107
+  },
+  {
+    "name": "American Journal of Roentgenology",
+    "abbr": "AJR Am J Roentgenol",
+    "category": "imaging",
+    "impact_factor": 7.4,
+    "h_index": 232
+  },
+  {
+    "name": "Radiology: Imaging Cancer",
+    "abbr": "Radiol Imaging Cancer",
+    "category": "imaging",
+    "impact_factor": 7.2,
+    "h_index": 30
+  },
+  {
+    "name": "Journal of Cardiovascular Computed Tomography",
+    "abbr": "J Cardiovasc Comput Tomogr",
+    "category": "imaging",
+    "impact_factor": 5.4,
+    "h_index": 75
+  },
+  {
+    "name": "Ultrasound in Obstetrics & Gynecology",
+    "abbr": "Ultrasound Obstet Gynecol",
+    "category": "imaging",
+    "impact_factor": 5.3,
+    "h_index": 187
+  },
+  {
+    "name": "Radiotherapy and Oncology",
+    "abbr": "Radiother Oncol",
+    "category": "imaging",
+    "impact_factor": 5.8,
+    "h_index": 196
+  },
+  {
+    "name": "International Journal of Radiation Oncology, Biology, Physics",
+    "abbr": "Int J Radiat Oncol Biol Phys",
+    "category": "imaging",
+    "impact_factor": 7.4,
+    "h_index": 295
   }
 ]
